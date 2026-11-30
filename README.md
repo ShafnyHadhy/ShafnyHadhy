@@ -50,12 +50,12 @@ A Java web application using MVC architecture for account management, fund trans
 
 ## Experience
 
-**Associate Software Engineer** · IT Starter Pvt Ltd · *26 Mar 2026 – Present*
+**Associate Software Engineer** · IT Starter Pvt Ltd · *Mar 2026 – Present*
 
 - Develop and maintain full-stack features across production and staging using Next.js, React with TypeScript, Laravel, and MySQL.
 - Build responsive interfaces and admin features, debug application issues, and integrate Claude and Mistral APIs for OCR and automated data extraction.
 
-**Intern Software Engineer** · IT Starter Pvt Ltd · *25 Sep 2025 – 26 Feb 2026*
+**Intern Software Engineer** · IT Starter Pvt Ltd · *Sep 2025 – Feb 2026*
 
 - Built a receipt-scanning feature integrating the Gemini API and automated bank transaction syncing with n8n.
 - Developed and debugged finance and POS application features using React, Laravel, and MySQL.
