@@ -2,7 +2,7 @@
 
 **Associate Software Engineer · Full-Stack Developer**
 
-I’m an Associate Software Engineer at IT Starter Pvt Ltd and a third-year BSc (Hons) Information Technology undergraduate specialising in Software Engineering at SLIIT. I build and maintain web applications and REST APIs using PHP/Laravel, React, TypeScript, Next.js, Node.js, and MySQL. I also integrate AI APIs, including Claude, Mistral, and Gemini, for application features such as OCR and automated data extraction.
+I’m an Associate Software Engineer at IT Starter Pvt Ltd and a final-year BSc (Hons) Information Technology undergraduate specialising in Software Engineering at SLIIT. I build and maintain web applications and REST APIs using PHP/Laravel, React, TypeScript, Next.js, Node.js and MySQL. I also integrate AI APIs, including Claude, Mistral and Gemini for application features such as OCR and automated data extraction.
 
 Sri Lanka · Open to full-time roles and internships
 
