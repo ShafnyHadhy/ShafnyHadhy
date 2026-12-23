@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="100" viewBox="0 0 420 100" role="img" aria-labelledby="title">
+  <title id="title">Engineering Lab simulations</title>
+  <rect width="420" height="100" rx="6" fill="#18242C"/>
+  <g font-family="system-ui, sans-serif" font-size="18" fill="#F6F4EF">
+    <g transform="translate(12 0)">
+      <path d="M2 21h42l-6-5m6 5-6 5 M44 33H2l6-5m-6 5 6 5" fill="none" stroke="#FFB388" stroke-width="2"/>
+      <text y="63" font-weight="700">Request</text><text y="86" font-size="15">Authorization</text>
+    </g>
+    <g transform="translate(152 0)">
+      <path d="M2 20h42v15H2z M8 25h18" fill="none" stroke="#FFB388" stroke-width="2"/>
+      <text y="63" font-weight="700">Cache</text><text y="86" font-size="15">Invalidation</text>
+    </g>
+    <g transform="translate(292 0)">
+      <path d="M3 28h44 M8 23v10 M26 20v16 M44 23v10" fill="none" stroke="#FFB388" stroke-width="2"/>
+      <text y="63" font-weight="700">Release</text><text y="86" font-size="15">Validation</text>
+    </g>
+  </g>
+</svg>
