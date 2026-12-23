@@ -1,62 +1,88 @@
-# Shafny Hadhy
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero/hero-light.svg">
+  <img src="./assets/hero/hero-light.svg" alt="Shafny Hadhy, Software Engineer. Building software. Connecting systems. Full-stack engineering, backend and software delivery.">
+</picture>
 
-**Associate Software Engineer · Full-Stack Developer**
+[Portfolio](https://www.shafnyhadhy.me/) · [LinkedIn](https://www.linkedin.com/in/shafnyhadhy) · [Email](mailto:shafnyhadhy@gmail.com)
 
-I’m an Associate Software Engineer at IT Starter Pvt Ltd and a final-year BSc (Hons) Information Technology undergraduate specialising in Software Engineering at SLIIT. I build and maintain web applications and REST APIs using PHP/Laravel, React, TypeScript, Next.js, Node.js and MySQL. I also integrate AI APIs, including Claude, Mistral and Gemini for application features such as OCR and automated data extraction.
+## About me
 
-Sri Lanka · Open to full-time roles and internships
+I'm a software engineer and a final-year BSc (Hons) Information Technology undergraduate specializing in Software Engineering at SLIIT. I like following a request beyond the interface: who can make it, which records it changes, and how to tell whether the next release still handles it correctly.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shafnyhadhy)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shafnyhadhy@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C5CE7?style=flat-square)](https://www.shafnyhadhy.me/)
+## Engineering focus
 
-## Technical Skills
+- **Backend engineering** · Designing REST endpoints and enforcing access rules with Node.js, NestJS and Laravel.
+- **Data & performance** · Modelling relationships in PostgreSQL and MySQL, indexing search queries and deciding when to invalidate Redis entries.
+- **Full-stack development** · Connecting responsive React and Next.js interfaces to application data with TypeScript.
+- **Infrastructure & delivery** · Packaging services with Docker and using GitHub Actions to validate changes before deployment to Oracle Cloud Infrastructure.
+- **AI & automation** · Extracting document fields with OCR and AI APIs, reviewing the results and automating repeatable workflows with n8n.
+- **Software quality** · Tracing production issues, reviewing fixes in Git and exercising user journeys with Playwright in CI.
 
-**Frontend:** ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=20232A) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+## Featured engineering projects
 
-**Backend:** ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+### Job Board SaaS
 
-**Databases and ORM:** ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![The listing API reads cached results from Redis and queries PostgreSQL on a miss.](assets/projects/jobboard.svg)
 
-**AI and Automation:** ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square) ![Mistral API](https://img.shields.io/badge/Mistral_API-F7D046?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+Employers publish listings and jobseekers search and apply through a role-aware Express REST API. PostgreSQL handles full-text search and enforces one application per person per job. Redis caches listing queries and rate-limits submissions. The release workflow checks that the commit passing CI is still current on `main` before packaging it for Oracle Cloud.
 
-**Tools and Infrastructure:** ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+[Source](https://github.com/ShafnyHadhy/jobboard-api) · [Case study](https://www.shafnyhadhy.me/projects/job-board) · [Live frontend](https://jobboard-api-navy.vercel.app/)
 
-## Selected Projects
+### Portfolio V2
 
-### [Job Board SaaS API](https://github.com/ShafnyHadhy/jobboard-api)
-`Node.js` · `Express` · `PostgreSQL` · `Prisma` · `Redis` · `Docker`
+![Conceptual navigation from architectural layers to the System Explorer and Engineering Lab.](assets/projects/portfolio.svg)
 
-A multi-role REST API for employers to manage job listings and applicants, and for jobseekers to search and apply. It combines JWT and Google OAuth authentication, PostgreSQL full-text search, relational constraints, Redis caching and rate limiting, and structured request logging.
+A Next.js and TypeScript portfolio that lets visitors inspect application layers in the System Explorer and change inputs in browser-based simulations. The responsive interface supports reduced motion. Vitest checks the underlying logic and Playwright exercises the built site in CI.
 
-### [Booking Platform REST API](https://github.com/ShafnyHadhy/booking-platform-api)
-`NestJS` · `TypeScript` · `PostgreSQL` · `Prisma` · `JWT` · `Docker`
+[Source](https://github.com/ShafnyHadhy/shafny-hadhy-portfolio) · [Explore the portfolio](https://www.shafnyhadhy.me/)
 
-A REST API for service management and the customer booking lifecycle. Its modular NestJS structure uses guarded JWT routes and a relational Prisma schema to manage booking state and data integrity; PostgreSQL runs in Docker, and the API is documented with a Postman collection.
+### CareBridge
 
-### [CareBridge Healthcare Microservices Platform](https://github.com/ShafnyHadhy/care-bridge)
-`Node.js` · `Express` · `React` · `MongoDB` · `Docker`
+![An Express gateway routes requests to the appointment and telemedicine services.](assets/projects/carebridge.svg)
 
-A full-stack healthcare application organized around an Express API gateway and separate services for areas such as patient and doctor management, appointments, telemedicine, and notifications. The project includes a React client, MongoDB data layer, and Docker Compose setup.
+Our team connected a React client to independent Express services through an API gateway, with MongoDB and Docker Compose. I developed the telemedicine service and most of the appointment service. A teammate also contributed to the appointment controller.
 
-### [CocoSmart Plantation Management System](https://github.com/ShafnyHadhy/cocosmart)
-`Node.js` · `Express` · `React` · `MongoDB`
+[Source](https://github.com/ShafnyHadhy/health_care_appointment-microservices) · [Case study](https://www.shafnyhadhy.me/projects/carebridge)
 
-A full-stack plantation management application with marketplace and finance modules. The React frontend uses REST APIs backed by Node.js and Express, with authentication and server-side validation.
+### Booking Platform API
 
-### [iBank Online Banking System](https://github.com/ShafnyHadhy/ibank)
-`Java` · `JSP` · `Servlets` · `MySQL`
+![A guarded request reaches the bookings module, which uses Prisma to access PostgreSQL.](assets/projects/booking.svg)
 
-A Java web application using MVC architecture for account management, fund transfers, and bill payments. It uses Servlets and JSP with MySQL for its database-backed banking workflows.
+A modular NestJS REST API separates authentication, services and bookings. The booking service checks that a service is active, rejects past dates and looks for an occupied slot before writing a reservation through Prisma to PostgreSQL.
 
-## Experience
+[Source](https://github.com/ShafnyHadhy/booking-platform-nestjs)
 
-**Associate Software Engineer** · IT Starter Pvt Ltd · *Mar 2026 – Nov 2026*
+## Engineering Lab
 
-- Develop and maintain full-stack features across production and staging using Next.js, React with TypeScript, Laravel, and MySQL.
-- Build responsive interfaces and admin features, debug application issues, and integrate Claude and Mistral APIs for OCR and automated data extraction.
+These static previews link to interactive simulations. Change an input in each workspace and follow the resulting trace.
 
-**Intern Software Engineer** · IT Starter Pvt Ltd · *Sep 2025 – Feb 2026*
+### API Explorer
 
-- Built a receipt-scanning feature integrating the Gemini API and automated bank transaction syncing with n8n.
-- Developed and debugged finance and POS application features using React, Laravel, and MySQL.
+![Preview of an HTTP request passing validation and returning a JSON response.](assets/lab/api-explorer.svg)
+
+Send the same request under different identities. Inspect how authentication, permissions and input validation change the HTTP status and JSON body.
+
+[Open the API Explorer](https://www.shafnyhadhy.me/lab/api-explorer)
+
+### Redis Caching Simulator
+
+![Preview of the API communicating separately with Redis and the database.](assets/lab/redis-simulator.svg)
+
+Read a record twice to compare a cache miss with a hit. Advance virtual time to expire its TTL, or invalidate the key and watch the next read return to the database.
+
+[Open the caching simulator](https://www.shafnyhadhy.me/lab/caching-simulator)
+
+### CI/CD Pipeline Simulator
+
+![Preview of commit verification, packaging and deployment gates.](assets/lab/pipeline-simulator.svg)
+
+Follow a simulated Job Board release from CI through deployment eligibility and commit verification. Inspect when the pipeline can package a release, establish a secure connection and deploy.
+
+[Open the pipeline simulator](https://www.shafnyhadhy.me/lab/pipeline-simulator)
+
+## Currently exploring
+
+I'm studying service boundaries, reliable releases and database query performance. For my final-year research at SLIIT, our topic is *An Uncertainty-Aware, Multilingual and Multimodal Civic Issue Reporting and Triage System for Local Authorities in Sri Lanka*. My part asks how the reliability of evidence should influence the priority of a reported issue when information is uncertain.
+
+[Browse my repositories](https://github.com/ShafnyHadhy?tab=repositories) or [get in touch](mailto:shafnyhadhy@gmail.com) to talk about the work.

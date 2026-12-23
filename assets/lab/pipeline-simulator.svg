@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" width="360" height="100" role="img" aria-labelledby="title">
+  <title id="title">Release gates</title>
+  <rect x=".5" y=".5" width="359" height="99" rx="6" fill="#192229" stroke="#52606A"/>
+  <defs><marker id="arrow" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 6 3-6 3z" fill="#ED905B"/></marker></defs>
+  <g fill="none" stroke="#ED905B" stroke-width="1.5" marker-end="url(#arrow)">
+    <path d="M114 50h10"/>
+    <path d="M232 50h10"/>
+  </g>
+  <g transform="translate(10 34)">
+    <rect width="104" height="32" rx="3" fill="#24313A" stroke="#788791"/>
+    <text x="52" y="21" text-anchor="middle" font-family="monospace" font-size="14" fill="#F6F4EF">Verify</text>
+  </g>
+  <g transform="translate(128 34)">
+    <rect width="104" height="32" rx="3" fill="#24313A" stroke="#788791"/>
+    <text x="52" y="21" text-anchor="middle" font-family="monospace" font-size="14" fill="#F6F4EF">Package</text>
+  </g>
+  <g transform="translate(246 34)">
+    <rect width="104" height="32" rx="3" fill="#24313A" stroke="#788791"/>
+    <text x="52" y="21" text-anchor="middle" font-family="monospace" font-size="14" fill="#F6F4EF">Deploy</text>
+  </g>
+</svg>
