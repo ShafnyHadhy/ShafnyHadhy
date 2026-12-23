@@ -14,7 +14,13 @@ The picture element offers a dark and light source using prefers-color-scheme, w
 
 Both heroes share a 900 × 188 coordinate system. Update text and geometry in both files. Each layer is a diamond in the same projection. A dotted vertical path crosses the stack. One circle moves down and back over 3.4 seconds to suggest a request and response. The animation runs once, only when the image renderer supports CSS motion and reports no reduced-motion preference. All identity text, connections and layers are present in the initial frame.
 
-The primary projects use 440 × 90 panels. Supporting projects retain 360 × 100 diagrams, and the three Lab workspaces share a 420 × 100 strip. Keep node labels short. Branches indicate separate destinations and arrowheads indicate direction. Diagram descriptions belong in both SVG titles and the README’s contextual alt text. Keep user-facing explanations in Markdown so they can wrap, be selected and be read aloud.
+The flagship Job Board project uses a 440 × 90 panel. Supporting projects retain 360 × 100 diagrams, and the three Lab workspaces share a 420 × 100 strip. Keep node labels short. Branches indicate separate destinations and arrowheads indicate direction. Diagram descriptions belong in both SVG titles and the README’s contextual alt text. Keep user-facing explanations in Markdown so they can wrap, be selected and be read aloud.
+
+## Technology logos
+
+The 36 px logos in `assets/stack` come from the original SVGs in [Devicon v2.17.0](https://github.com/devicons/devicon/tree/v2.17.0/icons). The [upstream MIT notice](../assets/stack/LICENSE) accompanies the files. Brand marks belong to their respective owners. Each filename matches the upstream icon directory. Use its `*-original.svg` file when updating.
+
+Express and Prisma use light artwork in dark mode. Next.js gains a light rim. The Oracle icon crops the initial O from the Oracle wordmark to identify the provider of OCI. All other marks use the upstream artwork. Inline images separated by whitespace wrap within each group. Every image has a technology name as alternative text and a hover title.
 
 ## Before publishing
 
