@@ -10,12 +10,41 @@ I'm a final-year BSc (Hons) Information Technology undergraduate specializing in
 
 ## Engineering stack
 
-| Area | Toolkit |
-| --- | --- |
-| Frontend | **React** · TypeScript · Next.js |
-| Backend | **Node.js** · Express · Laravel · NestJS |
-| Data | **PostgreSQL** · MySQL · MongoDB · Redis · Prisma |
-| Delivery | **Docker** · Git · Linux · GitHub Actions · Oracle Cloud |
+<p>
+  <strong>Languages &amp; Frontend</strong><br>
+  <img src="./assets/stack/typescript.svg" width="36" height="36" alt="TypeScript" title="TypeScript">
+  <img src="./assets/stack/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript">
+  <img src="./assets/stack/react.svg" width="36" height="36" alt="React" title="React">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nextjs-dark.svg"><img src="./assets/stack/nextjs.svg" width="36" height="36" alt="Next.js" title="Next.js"></picture>
+  <img src="./assets/stack/tailwindcss.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS">
+</p>
+
+<p>
+  <strong>Backend</strong><br>
+  <img src="./assets/stack/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/express-dark.svg"><img src="./assets/stack/express.svg" width="36" height="36" alt="Express" title="Express"></picture>
+  <img src="./assets/stack/php.svg" width="36" height="36" alt="PHP" title="PHP">
+  <img src="./assets/stack/laravel.svg" width="36" height="36" alt="Laravel" title="Laravel">
+  <img src="./assets/stack/nestjs.svg" width="36" height="36" alt="NestJS" title="NestJS">
+</p>
+
+<p>
+  <strong>Databases &amp; Caching</strong><br>
+  <img src="./assets/stack/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">
+  <img src="./assets/stack/mysql.svg" width="36" height="36" alt="MySQL" title="MySQL">
+  <img src="./assets/stack/mongodb.svg" width="36" height="36" alt="MongoDB" title="MongoDB">
+  <img src="./assets/stack/redis.svg" width="36" height="36" alt="Redis" title="Redis">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/prisma-dark.svg"><img src="./assets/stack/prisma.svg" width="36" height="36" alt="Prisma" title="Prisma"></picture>
+</p>
+
+<p>
+  <strong>Infrastructure &amp; Delivery</strong><br>
+  <img src="./assets/stack/git.svg" width="36" height="36" alt="Git" title="Git">
+  <img src="./assets/stack/githubactions.svg" width="36" height="36" alt="GitHub Actions" title="GitHub Actions">
+  <img src="./assets/stack/docker.svg" width="36" height="36" alt="Docker" title="Docker">
+  <img src="./assets/stack/linux.svg" width="36" height="36" alt="Linux" title="Linux">
+  <img src="./assets/stack/oracle.svg" width="36" height="36" alt="Oracle Cloud Infrastructure" title="Oracle Cloud Infrastructure">
+</p>
 
 `REST APIs` · `Authentication` · `Caching` · `CI/CD` · `Cloud deployment`
 
@@ -32,16 +61,6 @@ A role-aware job board for publishing vacancies, searching listings and applying
 **Express · Redis · PostgreSQL · GitHub Actions**
 
 The release checks that the commit passing CI is still current on `main` before packaging. [Case study](https://www.shafnyhadhy.me/projects/job-board) · [Live app](https://jobboard-api-navy.vercel.app/)
-
-### [Portfolio V2](https://github.com/ShafnyHadhy/shafny-hadhy-portfolio)
-
-An interactive engineering portfolio where visitors inspect system layers and run browser simulations.
-
-![The System Explorer reveals layers. Engineering Lab inputs change the execution trace.](assets/projects/portfolio.svg)
-
-**Next.js · TypeScript · Vitest · Playwright**
-
-CI checks the simulation logic and exercises the built site in a browser. [Explore the portfolio](https://www.shafnyhadhy.me/)
 
 ### [CareBridge](https://github.com/ShafnyHadhy/health_care_appointment-microservices)
 
