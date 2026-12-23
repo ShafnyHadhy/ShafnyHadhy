@@ -1,21 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" width="360" height="100" role="img" aria-labelledby="title">
-  <title id="title">Job listing reads</title>
-  <rect x=".5" y=".5" width="359" height="99" rx="6" fill="#192229" stroke="#52606A"/>
-  <defs><marker id="arrow" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 6 3-6 3z" fill="#ED905B"/></marker></defs>
-  <g fill="none" stroke="#ED905B" stroke-width="1.5" marker-end="url(#arrow)">
-    <path d="M118 50h28V26h31"/>
-    <path d="M146 50v24h31"/>
-  </g>
-  <g transform="translate(12 34)">
-    <rect width="104" height="32" rx="3" fill="#24313A" stroke="#788791"/>
-    <text x="52" y="21" text-anchor="middle" font-family="monospace" font-size="14" fill="#F6F4EF">Express</text>
-  </g>
-  <g transform="translate(182 10)">
-    <rect width="152" height="32" rx="3" fill="#24313A" stroke="#788791"/>
-    <text x="76" y="21" text-anchor="middle" font-family="monospace" font-size="14" fill="#F6F4EF">Redis</text>
-  </g>
-  <g transform="translate(182 58)">
-    <rect width="152" height="32" rx="3" fill="#24313A" stroke="#788791"/>
-    <text x="76" y="21" text-anchor="middle" font-family="monospace" font-size="14" fill="#F6F4EF">PostgreSQL</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="90" viewBox="0 0 440 90" role="img" aria-labelledby="title">
+  <title id="title">Job listing reads and release path</title>
+  <rect width="440" height="90" rx="6" fill="#18242C"/>
+  <g font-family="system-ui, sans-serif" font-size="18" fill="#F6F4EF">
+    <path d="M106 32h30V18h25 M136 32v14h25" stroke="#F7A170" stroke-width="2" fill="none"/>
+    <text x="18" y="38" font-weight="700">Express</text>
+    <text x="170" y="25">Redis</text><text x="170" y="52">PostgreSQL</text>
+    <path d="M18 62h404" stroke="#50616C"/>
+    <text x="18" y="82" font-family="monospace" font-size="16" fill="#FFB388">CI → verify main → package → Oracle Cloud</text>
   </g>
 </svg>
